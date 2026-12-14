@@ -22,19 +22,21 @@ corner_radius_top_right = 32
 corner_radius_bottom_right = 32
 corner_radius_bottom_left = 32
 
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_3ob2s"]
-bg_color = Color(0.39162773, 0.39162773, 0.39162773, 0.39215687)
-corner_radius_top_left = 20
-corner_radius_top_right = 20
-corner_radius_bottom_right = 20
-corner_radius_bottom_left = 20
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_81bj1"]
+bg_color = Color(0, 0.9411765, 0.9411765, 1)
+corner_radius_top_left = 32
+corner_radius_top_right = 32
+corner_radius_bottom_right = 32
+corner_radius_bottom_left = 32
 
 [node name="Button" type="Button" unique_id=75499428]
 custom_minimum_size = Vector2(700, 160)
+theme_override_colors/font_color = Color(0.8745098, 0.8745098, 0.8745098, 1)
+theme_override_colors/font_disabled_color = Color(0.8745098, 0.8745098, 0.8745098, 1)
 theme_override_constants/outline_size = 16
 theme_override_font_sizes/font_size = 32
 theme_override_styles/normal = SubResource("StyleBoxFlat_7cddq")
 theme_override_styles/pressed = SubResource("StyleBoxFlat_evfwu")
 theme_override_styles/hover = SubResource("StyleBoxFlat_jyhfb")
-theme_override_styles/disabled = SubResource("StyleBoxFlat_3ob2s")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_81bj1")
 text = "room ON"
